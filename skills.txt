@@ -22,10 +22,10 @@ SysAdmin DevOps Skills
 ---
 
 {{ Shell Script }}
-	[4] Functions
-	[4] if, Case, test
+	[5] Functions
+	[5] if, Case, test
 	[4] For, while, until
-	[3] test '[ ]'
+	[4] test '[ ]'
 ---
 
 {{ Bash only }}
@@ -41,7 +41,7 @@ SysAdmin DevOps Skills
 	[3] Pipes, redirections & file descriptors
 	[5] ls, pwd, cp
 	[5] mkdir, rm, rmdir, mktemp
-	[2] stat, lsattr
+	[3] stat, lsattr
 	[4] touch
 	[4] which, whereis
 	[3] locate, find
@@ -55,11 +55,16 @@ SysAdmin DevOps Skills
 	[0] Emacs
 ---
 
+{{ Terminal Multiplexers }}
+	[2] tmux
+	[0] GNU screen
+	[0] Zellij
+---
 
 {{ GIT & CI/CD }}
 	[5] git (clone, pull, push..)
-	[2] git (merge, rebase, checkout)
-	[1] Ansible playbooks
+	[1] git (merge, rebase, checkout)
+	[3] Ansible ad hoc/playbooks
 	[0] Terraform
 	[0] Runners
 ---
@@ -88,7 +93,7 @@ SysAdmin DevOps Skills
 	[4] apt
 	[4] dnf
 	[0] yum
-	[1] zypper
+	[2] zypper
 	[3] pacman
 	[4] xbps
 ---
@@ -104,16 +109,17 @@ SysAdmin DevOps Skills
 	[3] ps
 	[4] top/htop, uptime & w
 	[0] vmstat
-	[3] cron & anacron
+	[2] cron & anacron
 ---
 
 
 {{ Storage & FileSystem }}
-	[4] du, df, lsblk
+	[3] du, df, lsblk
 	[3] scp, tar & rsync
-	[3] fstap, mount
+	[2] fstap, mount
 	[0] LVM, RAID, NFS
 	[0] Backup 3-2-1
+	[1] superblocks/inodes
 ---
 
 
@@ -165,10 +171,14 @@ SysAdmin DevOps Skills
 	[0] udevadm
 ---
 
+{{ SELinux }}
+	[4] users_u
+	[4] roles_r
+	[3] types_t/domains_t
+	[1] containers/capabilities
+	[1] sealert/auditd
 
 {{ Access & Sec }}
-	[4] SELinux
-	[2] tlog
 	[2] pubkeys & hardening
 	[3] sshd_config
 	[1] openssl
@@ -185,7 +195,7 @@ SysAdmin DevOps Skills
 	[3] Volumes
 	[2] Pods
 	[1] quadlet
-	[3] Build Images
+	[4] Build Images
 ---
 
 
