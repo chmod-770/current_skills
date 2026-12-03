@@ -17,18 +17,15 @@ SysAdmin DevOps Skills
 	[4] bash
 	[3] python
 	[2] awk
-	[3] nasm elf64
-	[3] C, C#, Dart, JS & HTML5/CSS3
+	[2] nasm elf64, C, C#, Dart, JS & HTML5/CSS3
 ---
 
-{{ Shell Script }}
+{{ Shell/Bash Script }}
 	[4] Functions
 	[4] if, Case, test
 	[4] For, while, until
 	[3] test '[ ]'
----
 
-{{ Bash only }}
 	[4] Parameter Expansion 
 	[4] test '[[ ]]'
 	[3] aritmetic expansion (( ))
@@ -59,7 +56,7 @@ SysAdmin DevOps Skills
 {{ GIT & CI/CD }}
 	[5] git (clone, pull, push..)
 	[2] git (merge, rebase, checkout)
-	[1] Ansible playbooks
+	[2] Ansible playbooks
 	[0] Terraform
 	[0] Runners
 ---
@@ -108,11 +105,12 @@ SysAdmin DevOps Skills
 ---
 
 
-{{ Storage & FileSystem }}
+{{ Storage, FileSystem, Blocks.. }}
 	[4] du, df, lsblk
 	[3] scp, tar & rsync
 	[3] fstap, mount
-	[0] LVM, RAID, NFS
+	[2] ext2/3/4, xfat, lvm, btrfs
+	[0] LVM, RAID, NFS/SMB
 	[0] Backup 3-2-1
 ---
 
@@ -157,9 +155,8 @@ SysAdmin DevOps Skills
 {{ Kernel Management }}
 	[3] Namespaces
 	[3] cgroups
-	[4] modprobe
-	[4] lspci
-	[4] lsmod
+	[3] modprobe, lsmod
+	[3] pciutils
 	[3] dracut
 	[3] grub
 	[0] udevadm
@@ -168,7 +165,6 @@ SysAdmin DevOps Skills
 
 {{ Access & Sec }}
 	[4] SELinux
-	[2] tlog
 	[2] pubkeys & hardening
 	[3] sshd_config
 	[1] openssl
@@ -190,11 +186,11 @@ SysAdmin DevOps Skills
 
 
 {{ Clusters Tools }}
-	[3] kubectl
-	[3] K3s
-	[3] kind
+	[2] kubectl
+	[2] K3s
+	[2] kind
 	[1] minikube
-	[2] kubernetes
+	[1] kubernetes
 	[1] openshift
 ---
 
