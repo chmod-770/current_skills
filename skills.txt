@@ -186,12 +186,12 @@ SysAdmin DevOps Skills
 
 
 {{ Clusters Tools }}
-	[2] kubectl
-	[2] K3s
-	[2] kind
+	[3] kubectl
+	[3] K3s
+	[3] kind
 	[1] minikube
-	[1] kubernetes
-	[1] openshift
+	[2] kubernetes
+	[2] openshift
 ---
 
 
